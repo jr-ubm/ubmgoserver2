@@ -17,7 +17,7 @@ on:
 # Saknas secrets byggs imagen ändå, men den laddas inte upp.
 env:
   REGISTRY: docker.io
-  IMAGE_NAME: stefanholmberg/ubmgoserver
+  IMAGE_NAME: jrubm/ubmgoserver
 
 jobs:
   test:
